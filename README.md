@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kamolpon 👋
 
-<!--
-**imblackcatlover/imblackcatlover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the College of Computing, Khon Kaen University.
 
-Here are some ideas to get you started:
+## Tech
+Java · Spring Boot · Thymeleaf · PostgreSQL · Laravel · MySQL · Kotlin · C · Docker · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **PlantPal** — team web app for tree management (Java, Thymeleaf). I built the health reports and notifications pages.
+- **CornCare** — web app for maize leaf health analysis and growth stage monitoring.
+- **Terminal Text Editor** — group project for Operating Systems, written in C on Linux.
+- **stockdrinks** — stock and sales system for a beverage wholesale shop (Laravel, MySQL, Docker).
+
+## Contact
+- Email: <ใส่อีเมล>
