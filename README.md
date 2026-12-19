@@ -12,4 +12,4 @@ Java · Spring Boot · Thymeleaf · PostgreSQL · Laravel · MySQL · Kotlin · 
 - **stockdrinks** — stock and sales system for a beverage wholesale shop (Laravel, MySQL, Docker).
 
 ## Contact
-- Email: <ใส่อีเมล>
+- Email: kamolponketkaew@gmail.com
